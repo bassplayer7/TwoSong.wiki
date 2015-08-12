@@ -1,0 +1,5 @@
+- Build the application to allow the user to add at least:
+    - two songs
+    - two instruments
+    - two players
+- Take a random combination of those items and show the user who is play and what they are to play each round. Those users are eliminated from future rounds.
