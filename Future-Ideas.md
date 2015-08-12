@@ -1,0 +1,3 @@
+- Allow the user to choose more than one round.
+- Allow the user to select the song, instrument, and people by showing them strings representing the item to be chosen. For example, if there were three songs, and the user was to choose one, let them select between "Apples", "Oranges", and "Pears". Or if there are six people, allow them to choose between "Giraffe", "Elephant", "Dog", "Horse", "Cat", or "Mouse".
+- Let the user optionally input an odd amount of users and offer them an option to either select which person will be chosen twice or randomly select which person will be duplicated.
